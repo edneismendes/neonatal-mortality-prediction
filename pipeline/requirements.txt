@@ -1,0 +1,10 @@
+pandas>=2.2
+pyarrow>=15
+numpy>=1.26
+scikit-learn>=1.5
+xgboost>=2.1
+lightgbm>=4.5
+catboost>=1.2.5
+hyperopt>=0.2.7
+shap>=0.46
+joblib>=1.4

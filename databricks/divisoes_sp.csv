@@ -1,0 +1,646 @@
+cod_ibge6,municipio,drs,drs_nome,rras,regiao_saude,regiao_saude_nome
+350010,Adamantina,9,Marília,10,adamantina,Adamantina
+350020,Adolfo,15,São José do Rio Preto,12,jose-bonifacio,José Bonifácio
+350030,Aguaí,14,São João da Boa Vista,15,mantiqueira,Mantiqueira
+350040,Águas da Prata,14,São João da Boa Vista,15,mantiqueira,Mantiqueira
+350050,Águas de Lindóia,7,Campinas,15,circuito-das-aguas,Circuito das Águas
+350055,Águas de Santa Bárbara,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+350060,Águas de São Pedro,10,Piracicaba,14,piracicaba,Piracicaba
+350070,Agudos,6,Bauru,9,bauru,Bauru
+350075,Alambari,16,Sorocaba,8,itapetininga,Itapetininga
+350080,Alfredo Marcondes,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+350090,Altair,5,Barretos,13,norte-barretos,Norte - Barretos
+350100,Altinópolis,13,Ribeirão Preto,13,vale-das-cachoeiras,Vale das Cachoeiras
+350110,Alto Alegre,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+350115,Alumínio,16,Sorocaba,8,sorocaba,Sorocaba
+350120,Álvares Florence,15,São José do Rio Preto,12,votuporanga,Votuporanga
+350130,Álvares Machado,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+350140,Álvaro de Carvalho,9,Marília,10,marilia,Marília
+350150,Alvinlândia,9,Marília,10,marilia,Marília
+350160,Americana,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+350170,Américo Brasiliense,3,Araraquara,18,central-do-drs-iii,Central do DRS III
+350180,Américo de Campos,15,São José do Rio Preto,12,votuporanga,Votuporanga
+350190,Amparo,7,Campinas,15,circuito-das-aguas,Circuito das Águas
+350200,Analândia,10,Piracicaba,14,rio-claro,Rio Claro
+350210,Andradina,2,Araçatuba,19,lagos-do-drs-ii,Lagos do DRS II
+350220,Angatuba,16,Sorocaba,8,itapetininga,Itapetininga
+350230,Anhembi,6,Bauru,9,polo-cuesta,Polo Cuesta
+350240,Anhumas,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+350250,Aparecida,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+350260,Aparecida d'Oeste,15,São José do Rio Preto,12,jales,Jales
+350270,Apiaí,16,Sorocaba,8,itapeva,Itapeva
+350275,Araçariguama,16,Sorocaba,8,sorocaba,Sorocaba
+350280,Araçatuba,2,Araçatuba,19,central-do-drs-ii,Central do DRS II
+350290,Araçoiaba da Serra,16,Sorocaba,8,sorocaba,Sorocaba
+350300,Aramina,8,Franca,13,alta-mogiana,Alta Mogiana
+350310,Arandu,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+350315,Arapeí,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+350320,Araraquara,3,Araraquara,18,central-do-drs-iii,Central do DRS III
+350330,Araras,10,Piracicaba,14,araras,Araras
+350335,Arco-Íris,9,Marília,10,tupa,Tupã
+350340,Arealva,6,Bauru,9,bauru,Bauru
+350350,Areias,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+350360,Areiópolis,6,Bauru,9,polo-cuesta,Polo Cuesta
+350370,Ariranha,15,São José do Rio Preto,12,catanduva,Catanduva
+350380,Artur Nogueira,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+350390,Arujá,1,Grande São Paulo,2,alto-do-tiete,Alto do Tietê
+350395,Aspásia,15,São José do Rio Preto,12,jales,Jales
+350400,Assis,9,Marília,10,assis,Assis
+350410,Atibaia,7,Campinas,16,braganca,Bragança
+350420,Auriflama,2,Araçatuba,19,central-do-drs-ii,Central do DRS II
+350430,Avaí,6,Bauru,9,bauru,Bauru
+350440,Avanhandava,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+350450,Avaré,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+350460,Bady Bassitt,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+350470,Balbinos,6,Bauru,9,bauru,Bauru
+350480,Bálsamo,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+350490,Bananal,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+350500,Barão de Antonina,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+350510,Barbosa,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+350520,Bariri,6,Bauru,9,jau,Jaú
+350530,Barra Bonita,6,Bauru,9,jau,Jaú
+350535,Barra do Chapéu,16,Sorocaba,8,itapeva,Itapeva
+350540,Barra do Turvo,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+350550,Barretos,5,Barretos,13,norte-barretos,Norte - Barretos
+350560,Barrinha,13,Ribeirão Preto,13,horizonte-verde,Horizonte Verde
+350570,Barueri,1,Grande São Paulo,5,rota-dos-bandeirantes,Rota dos Bandeirantes
+350580,Bastos,9,Marília,10,tupa,Tupã
+350590,Batatais,13,Ribeirão Preto,13,vale-das-cachoeiras,Vale das Cachoeiras
+350600,Bauru,6,Bauru,9,bauru,Bauru
+350610,Bebedouro,5,Barretos,13,sul-barretos,Sul - Barretos
+350620,Bento de Abreu,2,Araçatuba,19,central-do-drs-ii,Central do DRS II
+350630,Bernardino de Campos,9,Marília,10,ourinhos,Ourinhos
+350635,Bertioga,4,Baixada Santista,7,baixada-santista,Baixada Santista
+350640,Bilac,2,Araçatuba,19,central-do-drs-ii,Central do DRS II
+350650,Birigui,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+350660,Biritiba Mirim,1,Grande São Paulo,2,alto-do-tiete,Alto do Tietê
+350670,Boa Esperança do Sul,3,Araraquara,18,central-do-drs-iii,Central do DRS III
+350680,Bocaina,6,Bauru,9,jau,Jaú
+350690,Bofete,6,Bauru,9,polo-cuesta,Polo Cuesta
+350700,Boituva,16,Sorocaba,8,sorocaba,Sorocaba
+350710,Bom Jesus dos Perdões,7,Campinas,16,braganca,Bragança
+350715,Bom Sucesso de Itararé,16,Sorocaba,8,itapeva,Itapeva
+350720,Borá,9,Marília,10,assis,Assis
+350730,Boracéia,6,Bauru,9,jau,Jaú
+350740,Borborema,3,Araraquara,18,centro-oeste-do-drs-iii,Centro Oeste do DRS III
+350745,Borebi,6,Bauru,9,bauru,Bauru
+350750,Botucatu,6,Bauru,9,polo-cuesta,Polo Cuesta
+350760,Bragança Paulista,7,Campinas,16,braganca,Bragança
+350770,Braúna,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+350775,Brejo Alegre,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+350780,Brodowski,13,Ribeirão Preto,13,vale-das-cachoeiras,Vale das Cachoeiras
+350790,Brotas,6,Bauru,9,jau,Jaú
+350800,Buri,16,Sorocaba,8,itapeva,Itapeva
+350810,Buritama,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+350820,Buritizal,8,Franca,13,alta-mogiana,Alta Mogiana
+350830,Cabrália Paulista,6,Bauru,9,bauru,Bauru
+350840,Cabreúva,7,Campinas,16,jundiai,Jundiaí
+350850,Caçapava,17,Taubaté,17,alto-vale-do-paraiba,Alto Vale do Paraíba
+350860,Cachoeira Paulista,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+350870,Caconde,14,São João da Boa Vista,15,rio-pardo,Rio Pardo
+350880,Cafelândia,6,Bauru,9,lins,Lins
+350890,Caiabu,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+350900,Caieiras,1,Grande São Paulo,3,franco-da-rocha,Franco da Rocha
+350910,Caiuá,11,Presidente Prudente,11,extremo-oeste-paulista,Extremo Oeste Paulista
+350920,Cajamar,1,Grande São Paulo,3,franco-da-rocha,Franco da Rocha
+350925,Cajati,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+350930,Cajobi,5,Barretos,13,norte-barretos,Norte - Barretos
+350940,Cajuru,13,Ribeirão Preto,13,vale-das-cachoeiras,Vale das Cachoeiras
+350945,Campina do Monte Alegre,16,Sorocaba,8,itapetininga,Itapetininga
+350950,Campinas,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+350960,Campo Limpo Paulista,7,Campinas,16,jundiai,Jundiaí
+350970,Campos do Jordão,17,Taubaté,17,v-paraiba-reg-serrana,Vale do Paraíba e Região Serrana
+350980,Campos Novos Paulista,9,Marília,10,marilia,Marília
+350990,Cananéia,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+350995,Canas,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+351000,Cândido Mota,9,Marília,10,assis,Assis
+351010,Cândido Rodrigues,3,Araraquara,18,norte-do-drs-iii,Norte do DRS III
+351015,Canitar,9,Marília,10,ourinhos,Ourinhos
+351020,Capão Bonito,16,Sorocaba,8,itapetininga,Itapetininga
+351030,Capela do Alto,16,Sorocaba,8,sorocaba,Sorocaba
+351040,Capivari,10,Piracicaba,14,piracicaba,Piracicaba
+351050,Caraguatatuba,17,Taubaté,17,litoral-norte,Litoral Norte
+351060,Carapicuíba,1,Grande São Paulo,5,rota-dos-bandeirantes,Rota dos Bandeirantes
+351070,Cardoso,15,São José do Rio Preto,12,votuporanga,Votuporanga
+351080,Casa Branca,14,São João da Boa Vista,15,rio-pardo,Rio Pardo
+351090,Cássia dos Coqueiros,13,Ribeirão Preto,13,vale-das-cachoeiras,Vale das Cachoeiras
+351100,Castilho,2,Araçatuba,19,lagos-do-drs-ii,Lagos do DRS II
+351110,Catanduva,15,São José do Rio Preto,12,catanduva,Catanduva
+351120,Catiguá,15,São José do Rio Preto,12,catanduva,Catanduva
+351130,Cedral,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+351140,Cerqueira César,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+351150,Cerquilho,16,Sorocaba,8,itapetininga,Itapetininga
+351160,Cesário Lange,16,Sorocaba,8,itapetininga,Itapetininga
+351170,Charqueada,10,Piracicaba,14,piracicaba,Piracicaba
+351190,Clementina,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+351200,Colina,5,Barretos,13,norte-barretos,Norte - Barretos
+351210,Colômbia,5,Barretos,13,norte-barretos,Norte - Barretos
+351220,Conchal,10,Piracicaba,14,araras,Araras
+351230,Conchas,6,Bauru,9,polo-cuesta,Polo Cuesta
+351240,Cordeirópolis,10,Piracicaba,14,limeira,Limeira
+351250,Coroados,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+351260,Coronel Macedo,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+351270,Corumbataí,10,Piracicaba,14,rio-claro,Rio Claro
+351280,Cosmópolis,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+351290,Cosmorama,15,São José do Rio Preto,12,votuporanga,Votuporanga
+351300,Cotia,1,Grande São Paulo,4,mananciais,Mananciais
+351310,Cravinhos,13,Ribeirão Preto,13,aquifero-guarani,Aquífero Guarani
+351320,Cristais Paulista,8,Franca,13,tres-colinas,Três Colinas
+351330,Cruzália,9,Marília,10,assis,Assis
+351340,Cruzeiro,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+351350,Cubatão,4,Baixada Santista,7,baixada-santista,Baixada Santista
+351360,Cunha,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+351370,Descalvado,3,Araraquara,18,coracao-do-drs-iii,Coração do DRS III
+351380,Diadema,1,Grande São Paulo,1,grande-abc,Grande ABC
+351385,Dirce Reis,15,São José do Rio Preto,12,jales,Jales
+351390,Divinolândia,14,São João da Boa Vista,15,rio-pardo,Rio Pardo
+351400,Dobrada,3,Araraquara,18,norte-do-drs-iii,Norte do DRS III
+351410,Dois Córregos,6,Bauru,9,jau,Jaú
+351420,Dolcinópolis,15,São José do Rio Preto,12,jales,Jales
+351430,Dourado,3,Araraquara,18,coracao-do-drs-iii,Coração do DRS III
+351440,Dracena,11,Presidente Prudente,11,alta-paulista,Alta Paulista
+351450,Duartina,6,Bauru,9,bauru,Bauru
+351460,Dumont,13,Ribeirão Preto,13,horizonte-verde,Horizonte Verde
+351470,Echaporã,9,Marília,10,marilia,Marília
+351480,Eldorado,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+351490,Elias Fausto,10,Piracicaba,14,piracicaba,Piracicaba
+351492,Elisiário,15,São José do Rio Preto,12,catanduva,Catanduva
+351495,Embaúba,15,São José do Rio Preto,12,catanduva,Catanduva
+351500,Embu das Artes,1,Grande São Paulo,4,mananciais,Mananciais
+351510,Embu-Guaçu,1,Grande São Paulo,4,mananciais,Mananciais
+351512,Emilianópolis,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+351515,Engenheiro Coelho,10,Piracicaba,14,limeira,Limeira
+351518,Espírito Santo do Pinhal,14,São João da Boa Vista,15,mantiqueira,Mantiqueira
+351519,Espírito Santo do Turvo,9,Marília,10,ourinhos,Ourinhos
+351520,Estrela d'Oeste,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+351530,Estrela do Norte,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+351535,Euclides da Cunha Paulista,11,Presidente Prudente,11,pontal-do-paranapanema,Pontal do Paranapanema
+351540,Fartura,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+351550,Fernandópolis,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+351560,Fernando Prestes,15,São José do Rio Preto,12,catanduva,Catanduva
+351565,Fernão,9,Marília,10,marilia,Marília
+351570,Ferraz de Vasconcelos,1,Grande São Paulo,2,alto-do-tiete,Alto do Tietê
+351580,Flora Rica,11,Presidente Prudente,11,alta-paulista,Alta Paulista
+351590,Floreal,15,São José do Rio Preto,12,votuporanga,Votuporanga
+351600,Flórida Paulista,9,Marília,10,adamantina,Adamantina
+351610,Florínea,9,Marília,10,assis,Assis
+351620,Franca,8,Franca,13,tres-colinas,Três Colinas
+351630,Francisco Morato,1,Grande São Paulo,3,franco-da-rocha,Franco da Rocha
+351640,Franco da Rocha,1,Grande São Paulo,3,franco-da-rocha,Franco da Rocha
+351650,Gabriel Monteiro,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+351660,Gália,9,Marília,10,marilia,Marília
+351670,Garça,9,Marília,10,marilia,Marília
+351680,Gastão Vidigal,15,São José do Rio Preto,12,votuporanga,Votuporanga
+351685,Gavião Peixoto,3,Araraquara,18,central-do-drs-iii,Central do DRS III
+351690,General Salgado,15,São José do Rio Preto,12,votuporanga,Votuporanga
+351700,Getulina,6,Bauru,9,lins,Lins
+351710,Glicério,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+351720,Guaiçara,6,Bauru,9,lins,Lins
+351730,Guaimbê,9,Marília,10,marilia,Marília
+351740,Guaíra,5,Barretos,13,norte-barretos,Norte - Barretos
+351750,Guapiaçu,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+351760,Guapiara,16,Sorocaba,8,itapeva,Itapeva
+351770,Guará,8,Franca,13,alta-mogiana,Alta Mogiana
+351780,Guaraçaí,2,Araçatuba,19,lagos-do-drs-ii,Lagos do DRS II
+351790,Guaraci,5,Barretos,13,norte-barretos,Norte - Barretos
+351800,Guarani d'Oeste,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+351810,Guarantã,9,Marília,10,marilia,Marília
+351820,Guararapes,2,Araçatuba,19,central-do-drs-ii,Central do DRS II
+351830,Guararema,1,Grande São Paulo,2,alto-do-tiete,Alto do Tietê
+351840,Guaratinguetá,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+351850,Guareí,16,Sorocaba,8,itapetininga,Itapetininga
+351860,Guariba,13,Ribeirão Preto,13,horizonte-verde,Horizonte Verde
+351870,Guarujá,4,Baixada Santista,7,baixada-santista,Baixada Santista
+351880,Guarulhos,1,Grande São Paulo,2,alto-do-tiete,Alto do Tietê
+351885,Guatapará,13,Ribeirão Preto,13,aquifero-guarani,Aquífero Guarani
+351890,Guzolândia,2,Araçatuba,19,central-do-drs-ii,Central do DRS II
+351900,Herculândia,9,Marília,10,tupa,Tupã
+351905,Holambra,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+351907,Hortolândia,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+351910,Iacanga,6,Bauru,9,bauru,Bauru
+351920,Iacri,9,Marília,10,tupa,Tupã
+351925,Iaras,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+351930,Ibaté,3,Araraquara,18,coracao-do-drs-iii,Coração do DRS III
+351940,Ibirá,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+351950,Ibirarema,9,Marília,10,ourinhos,Ourinhos
+351960,Ibitinga,3,Araraquara,18,centro-oeste-do-drs-iii,Centro Oeste do DRS III
+351970,Ibiúna,16,Sorocaba,8,sorocaba,Sorocaba
+351980,Icém,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+351990,Iepê,11,Presidente Prudente,11,alto-capivari,Alto Capivari
+352000,Igaraçu do Tietê,6,Bauru,9,jau,Jaú
+352010,Igarapava,8,Franca,13,alta-mogiana,Alta Mogiana
+352020,Igaratá,17,Taubaté,17,alto-vale-do-paraiba,Alto Vale do Paraíba
+352030,Iguape,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+352040,Ilhabela,17,Taubaté,17,litoral-norte,Litoral Norte
+352042,Ilha Comprida,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+352044,Ilha Solteira,2,Araçatuba,19,lagos-do-drs-ii,Lagos do DRS II
+352050,Indaiatuba,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+352060,Indiana,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+352070,Indiaporã,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+352080,Inúbia Paulista,9,Marília,10,adamantina,Adamantina
+352090,Ipaussu,9,Marília,10,ourinhos,Ourinhos
+352100,Iperó,16,Sorocaba,8,sorocaba,Sorocaba
+352110,Ipeúna,10,Piracicaba,14,rio-claro,Rio Claro
+352115,Ipiguá,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+352120,Iporanga,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+352130,Ipuã,8,Franca,13,alta-anhanguera,Alta Anhanguera
+352140,Iracemápolis,10,Piracicaba,14,limeira,Limeira
+352150,Irapuã,15,São José do Rio Preto,12,catanduva,Catanduva
+352160,Irapuru,11,Presidente Prudente,11,alta-paulista,Alta Paulista
+352170,Itaberá,16,Sorocaba,8,itapeva,Itapeva
+352180,Itaí,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+352190,Itajobi,15,São José do Rio Preto,12,catanduva,Catanduva
+352200,Itaju,6,Bauru,9,jau,Jaú
+352210,Itanhaém,4,Baixada Santista,7,baixada-santista,Baixada Santista
+352215,Itaoca,16,Sorocaba,8,itapeva,Itapeva
+352220,Itapecerica da Serra,1,Grande São Paulo,4,mananciais,Mananciais
+352230,Itapetininga,16,Sorocaba,8,itapetininga,Itapetininga
+352240,Itapeva,16,Sorocaba,8,itapeva,Itapeva
+352250,Itapevi,1,Grande São Paulo,5,rota-dos-bandeirantes,Rota dos Bandeirantes
+352260,Itapira,14,São João da Boa Vista,15,baixa-mogiana,Baixa Mogiana
+352265,Itapirapuã Paulista,16,Sorocaba,8,itapeva,Itapeva
+352270,Itápolis,3,Araraquara,18,centro-oeste-do-drs-iii,Centro Oeste do DRS III
+352280,Itaporanga,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+352290,Itapuí,6,Bauru,9,jau,Jaú
+352300,Itapura,2,Araçatuba,19,lagos-do-drs-ii,Lagos do DRS II
+352310,Itaquaquecetuba,1,Grande São Paulo,2,alto-do-tiete,Alto do Tietê
+352320,Itararé,16,Sorocaba,8,itapeva,Itapeva
+352330,Itariri,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+352340,Itatiba,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+352350,Itatinga,6,Bauru,9,polo-cuesta,Polo Cuesta
+352360,Itirapina,10,Piracicaba,14,rio-claro,Rio Claro
+352370,Itirapuã,8,Franca,13,tres-colinas,Três Colinas
+352380,Itobi,14,São João da Boa Vista,15,rio-pardo,Rio Pardo
+352390,Itu,16,Sorocaba,8,sorocaba,Sorocaba
+352400,Itupeva,7,Campinas,16,jundiai,Jundiaí
+352410,Ituverava,8,Franca,13,alta-mogiana,Alta Mogiana
+352420,Jaborandi,5,Barretos,13,norte-barretos,Norte - Barretos
+352430,Jaboticabal,13,Ribeirão Preto,13,horizonte-verde,Horizonte Verde
+352440,Jacareí,17,Taubaté,17,alto-vale-do-paraiba,Alto Vale do Paraíba
+352450,Jaci,15,São José do Rio Preto,12,jose-bonifacio,José Bonifácio
+352460,Jacupiranga,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+352470,Jaguariúna,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+352480,Jales,15,São José do Rio Preto,12,jales,Jales
+352490,Jambeiro,17,Taubaté,17,alto-vale-do-paraiba,Alto Vale do Paraíba
+352500,Jandira,1,Grande São Paulo,5,rota-dos-bandeirantes,Rota dos Bandeirantes
+352510,Jardinópolis,13,Ribeirão Preto,13,aquifero-guarani,Aquífero Guarani
+352520,Jarinu,7,Campinas,16,jundiai,Jundiaí
+352530,Jaú,6,Bauru,9,jau,Jaú
+352540,Jeriquara,8,Franca,13,tres-colinas,Três Colinas
+352550,Joanópolis,7,Campinas,16,braganca,Bragança
+352560,João Ramalho,11,Presidente Prudente,11,alto-capivari,Alto Capivari
+352570,José Bonifácio,15,São José do Rio Preto,12,jose-bonifacio,José Bonifácio
+352580,Júlio Mesquita,9,Marília,10,marilia,Marília
+352585,Jumirim,16,Sorocaba,8,sorocaba,Sorocaba
+352590,Jundiaí,7,Campinas,16,jundiai,Jundiaí
+352600,Junqueirópolis,11,Presidente Prudente,11,alta-paulista,Alta Paulista
+352610,Juquiá,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+352620,Juquitiba,1,Grande São Paulo,4,mananciais,Mananciais
+352630,Lagoinha,17,Taubaté,17,v-paraiba-reg-serrana,Vale do Paraíba e Região Serrana
+352640,Laranjal Paulista,6,Bauru,9,polo-cuesta,Polo Cuesta
+352650,Lavínia,2,Araçatuba,19,lagos-do-drs-ii,Lagos do DRS II
+352660,Lavrinhas,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+352670,Leme,10,Piracicaba,14,araras,Araras
+352680,Lençóis Paulista,6,Bauru,9,bauru,Bauru
+352690,Limeira,10,Piracicaba,14,limeira,Limeira
+352700,Lindóia,7,Campinas,15,circuito-das-aguas,Circuito das Águas
+352710,Lins,6,Bauru,9,lins,Lins
+352720,Lorena,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+352725,Lourdes,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+352730,Louveira,7,Campinas,16,jundiai,Jundiaí
+352740,Lucélia,9,Marília,10,adamantina,Adamantina
+352750,Lucianópolis,6,Bauru,9,bauru,Bauru
+352760,Luís Antônio,13,Ribeirão Preto,13,aquifero-guarani,Aquífero Guarani
+352770,Luiziânia,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+352780,Lupércio,9,Marília,10,marilia,Marília
+352790,Lutécia,9,Marília,10,assis,Assis
+352800,Macatuba,6,Bauru,9,bauru,Bauru
+352810,Macaubal,15,São José do Rio Preto,12,votuporanga,Votuporanga
+352820,Macedônia,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+352830,Magda,15,São José do Rio Preto,12,votuporanga,Votuporanga
+352840,Mairinque,16,Sorocaba,8,sorocaba,Sorocaba
+352850,Mairiporã,1,Grande São Paulo,3,franco-da-rocha,Franco da Rocha
+352860,Manduri,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+352870,Marabá Paulista,11,Presidente Prudente,11,extremo-oeste-paulista,Extremo Oeste Paulista
+352880,Maracaí,9,Marília,10,assis,Assis
+352885,Marapoama,15,São José do Rio Preto,12,catanduva,Catanduva
+352890,Mariápolis,9,Marília,10,adamantina,Adamantina
+352900,Marília,9,Marília,10,marilia,Marília
+352910,Marinópolis,15,São José do Rio Preto,12,jales,Jales
+352920,Martinópolis,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+352930,Matão,3,Araraquara,18,norte-do-drs-iii,Norte do DRS III
+352940,Mauá,1,Grande São Paulo,1,grande-abc,Grande ABC
+352950,Mendonça,15,São José do Rio Preto,12,jose-bonifacio,José Bonifácio
+352960,Meridiano,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+352965,Mesópolis,15,São José do Rio Preto,12,jales,Jales
+352970,Miguelópolis,8,Franca,13,alta-mogiana,Alta Mogiana
+352980,Mineiros do Tietê,6,Bauru,9,jau,Jaú
+352990,Miracatu,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+353000,Mira Estrela,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+353010,Mirandópolis,2,Araçatuba,19,lagos-do-drs-ii,Lagos do DRS II
+353020,Mirante do Paranapanema,11,Presidente Prudente,11,pontal-do-paranapanema,Pontal do Paranapanema
+353030,Mirassol,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+353040,Mirassolândia,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+353050,Mococa,14,São João da Boa Vista,15,rio-pardo,Rio Pardo
+353060,Mogi das Cruzes,1,Grande São Paulo,2,alto-do-tiete,Alto do Tietê
+353070,Mogi Guaçu,14,São João da Boa Vista,15,baixa-mogiana,Baixa Mogiana
+353080,Mogi Mirim,14,São João da Boa Vista,15,baixa-mogiana,Baixa Mogiana
+353090,Mombuca,10,Piracicaba,14,piracicaba,Piracicaba
+353100,Monções,15,São José do Rio Preto,12,votuporanga,Votuporanga
+353110,Mongaguá,4,Baixada Santista,7,baixada-santista,Baixada Santista
+353120,Monte Alegre do Sul,7,Campinas,15,circuito-das-aguas,Circuito das Águas
+353130,Monte Alto,13,Ribeirão Preto,13,horizonte-verde,Horizonte Verde
+353140,Monte Aprazível,15,São José do Rio Preto,12,jose-bonifacio,José Bonifácio
+353150,Monte Azul Paulista,5,Barretos,13,sul-barretos,Sul - Barretos
+353160,Monte Castelo,11,Presidente Prudente,11,alta-paulista,Alta Paulista
+353170,Monteiro Lobato,17,Taubaté,17,alto-vale-do-paraiba,Alto Vale do Paraíba
+353180,Monte Mor,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+353190,Morro Agudo,8,Franca,13,alta-anhanguera,Alta Anhanguera
+353200,Morungaba,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+353205,Motuca,3,Araraquara,18,central-do-drs-iii,Central do DRS III
+353210,Murutinga do Sul,2,Araçatuba,19,lagos-do-drs-ii,Lagos do DRS II
+353215,Nantes,11,Presidente Prudente,11,alto-capivari,Alto Capivari
+353220,Narandiba,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+353230,Natividade da Serra,17,Taubaté,17,v-paraiba-reg-serrana,Vale do Paraíba e Região Serrana
+353240,Nazaré Paulista,7,Campinas,16,braganca,Bragança
+353250,Neves Paulista,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+353260,Nhandeara,15,São José do Rio Preto,12,votuporanga,Votuporanga
+353270,Nipoã,15,São José do Rio Preto,12,jose-bonifacio,José Bonifácio
+353280,Nova Aliança,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+353282,Nova Campina,16,Sorocaba,8,itapeva,Itapeva
+353284,Nova Canaã Paulista,15,São José do Rio Preto,12,santa-fe-do-sul,Santa Fé do Sul
+353286,Nova Castilho,2,Araçatuba,19,central-do-drs-ii,Central do DRS II
+353290,Nova Europa,3,Araraquara,18,centro-oeste-do-drs-iii,Centro Oeste do DRS III
+353300,Nova Granada,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+353310,Nova Guataporanga,11,Presidente Prudente,11,alta-paulista,Alta Paulista
+353320,Nova Independência,2,Araçatuba,19,lagos-do-drs-ii,Lagos do DRS II
+353325,Novais,15,São José do Rio Preto,12,catanduva,Catanduva
+353330,Nova Luzitânia,2,Araçatuba,19,central-do-drs-ii,Central do DRS II
+353340,Nova Odessa,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+353350,Novo Horizonte,15,São José do Rio Preto,12,catanduva,Catanduva
+353360,Nuporanga,8,Franca,13,alta-anhanguera,Alta Anhanguera
+353370,Ocauçu,9,Marília,10,marilia,Marília
+353380,Óleo,9,Marília,10,ourinhos,Ourinhos
+353390,Olímpia,5,Barretos,13,norte-barretos,Norte - Barretos
+353400,Onda Verde,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+353410,Oriente,9,Marília,10,marilia,Marília
+353420,Orindiúva,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+353430,Orlândia,8,Franca,13,alta-anhanguera,Alta Anhanguera
+353440,Osasco,1,Grande São Paulo,5,rota-dos-bandeirantes,Rota dos Bandeirantes
+353450,Oscar Bressane,9,Marília,10,marilia,Marília
+353460,Osvaldo Cruz,9,Marília,10,adamantina,Adamantina
+353470,Ourinhos,9,Marília,10,ourinhos,Ourinhos
+353475,Ouroeste,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+353480,Ouro Verde,11,Presidente Prudente,11,alta-paulista,Alta Paulista
+353490,Pacaembu,9,Marília,10,adamantina,Adamantina
+353500,Palestina,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+353510,Palmares Paulista,15,São José do Rio Preto,12,catanduva,Catanduva
+353520,Palmeira d'Oeste,15,São José do Rio Preto,12,jales,Jales
+353530,Palmital,9,Marília,10,assis,Assis
+353540,Panorama,11,Presidente Prudente,11,alta-paulista,Alta Paulista
+353550,Paraguaçu Paulista,9,Marília,10,assis,Assis
+353560,Paraibuna,17,Taubaté,17,alto-vale-do-paraiba,Alto Vale do Paraíba
+353570,Paraíso,15,São José do Rio Preto,12,catanduva,Catanduva
+353580,Paranapanema,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+353590,Paranapuã,15,São José do Rio Preto,12,jales,Jales
+353600,Parapuã,9,Marília,10,tupa,Tupã
+353610,Pardinho,6,Bauru,9,polo-cuesta,Polo Cuesta
+353620,Pariquera-Açu,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+353625,Parisi,15,São José do Rio Preto,12,votuporanga,Votuporanga
+353630,Patrocínio Paulista,8,Franca,13,tres-colinas,Três Colinas
+353640,Paulicéia,11,Presidente Prudente,11,alta-paulista,Alta Paulista
+353650,Paulínia,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+353657,Paulistânia,6,Bauru,9,bauru,Bauru
+353660,Paulo de Faria,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+353670,Pederneiras,6,Bauru,9,bauru,Bauru
+353680,Pedra Bela,7,Campinas,16,braganca,Bragança
+353690,Pedranópolis,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+353700,Pedregulho,8,Franca,13,tres-colinas,Três Colinas
+353710,Pedreira,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+353715,Pedrinhas Paulista,9,Marília,10,assis,Assis
+353720,Pedro de Toledo,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+353730,Penápolis,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+353740,Pereira Barreto,2,Araçatuba,19,lagos-do-drs-ii,Lagos do DRS II
+353750,Pereiras,6,Bauru,9,polo-cuesta,Polo Cuesta
+353760,Peruíbe,4,Baixada Santista,7,baixada-santista,Baixada Santista
+353770,Piacatu,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+353780,Piedade,16,Sorocaba,8,sorocaba,Sorocaba
+353790,Pilar do Sul,16,Sorocaba,8,sorocaba,Sorocaba
+353800,Pindamonhangaba,17,Taubaté,17,v-paraiba-reg-serrana,Vale do Paraíba e Região Serrana
+353810,Pindorama,15,São José do Rio Preto,12,catanduva,Catanduva
+353820,Pinhalzinho,7,Campinas,16,braganca,Bragança
+353830,Piquerobi,11,Presidente Prudente,11,extremo-oeste-paulista,Extremo Oeste Paulista
+353850,Piquete,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+353860,Piracaia,7,Campinas,16,braganca,Bragança
+353870,Piracicaba,10,Piracicaba,14,piracicaba,Piracicaba
+353880,Piraju,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+353890,Pirajuí,6,Bauru,9,bauru,Bauru
+353900,Pirangi,15,São José do Rio Preto,12,catanduva,Catanduva
+353910,Pirapora do Bom Jesus,1,Grande São Paulo,5,rota-dos-bandeirantes,Rota dos Bandeirantes
+353920,Pirapozinho,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+353930,Pirassununga,10,Piracicaba,14,araras,Araras
+353940,Piratininga,6,Bauru,9,bauru,Bauru
+353950,Pitangueiras,13,Ribeirão Preto,13,horizonte-verde,Horizonte Verde
+353960,Planalto,15,São José do Rio Preto,12,jose-bonifacio,José Bonifácio
+353970,Platina,9,Marília,10,assis,Assis
+353980,Poá,1,Grande São Paulo,2,alto-do-tiete,Alto do Tietê
+353990,Poloni,15,São José do Rio Preto,12,jose-bonifacio,José Bonifácio
+354000,Pompéia,9,Marília,10,marilia,Marília
+354010,Pongaí,6,Bauru,9,lins,Lins
+354020,Pontal,13,Ribeirão Preto,13,horizonte-verde,Horizonte Verde
+354025,Pontalinda,15,São José do Rio Preto,12,jales,Jales
+354030,Pontes Gestal,15,São José do Rio Preto,12,votuporanga,Votuporanga
+354040,Populina,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+354050,Porangaba,6,Bauru,9,polo-cuesta,Polo Cuesta
+354060,Porto Feliz,16,Sorocaba,8,sorocaba,Sorocaba
+354070,Porto Ferreira,3,Araraquara,18,coracao-do-drs-iii,Coração do DRS III
+354075,Potim,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+354080,Potirendaba,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+354085,Pracinha,9,Marília,10,adamantina,Adamantina
+354090,Pradópolis,13,Ribeirão Preto,13,horizonte-verde,Horizonte Verde
+354100,Praia Grande,4,Baixada Santista,7,baixada-santista,Baixada Santista
+354105,Pratânia,6,Bauru,9,polo-cuesta,Polo Cuesta
+354110,Presidente Alves,6,Bauru,9,bauru,Bauru
+354120,Presidente Bernardes,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+354130,Presidente Epitácio,11,Presidente Prudente,11,extremo-oeste-paulista,Extremo Oeste Paulista
+354140,Presidente Prudente,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+354150,Presidente Venceslau,11,Presidente Prudente,11,extremo-oeste-paulista,Extremo Oeste Paulista
+354160,Promissão,6,Bauru,9,lins,Lins
+354165,Quadra,16,Sorocaba,8,itapetininga,Itapetininga
+354170,Quatá,11,Presidente Prudente,11,alto-capivari,Alto Capivari
+354180,Queiroz,9,Marília,10,tupa,Tupã
+354190,Queluz,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+354200,Quintana,9,Marília,10,marilia,Marília
+354210,Rafard,10,Piracicaba,14,piracicaba,Piracicaba
+354220,Rancharia,11,Presidente Prudente,11,alto-capivari,Alto Capivari
+354230,Redenção da Serra,17,Taubaté,17,v-paraiba-reg-serrana,Vale do Paraíba e Região Serrana
+354240,Regente Feijó,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+354250,Reginópolis,6,Bauru,9,bauru,Bauru
+354260,Registro,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+354270,Restinga,8,Franca,13,tres-colinas,Três Colinas
+354280,Ribeira,16,Sorocaba,8,itapeva,Itapeva
+354290,Ribeirão Bonito,3,Araraquara,18,coracao-do-drs-iii,Coração do DRS III
+354300,Ribeirão Branco,16,Sorocaba,8,itapeva,Itapeva
+354310,Ribeirão Corrente,8,Franca,13,tres-colinas,Três Colinas
+354320,Ribeirão do Sul,9,Marília,10,ourinhos,Ourinhos
+354323,Ribeirão dos Índios,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+354325,Ribeirão Grande,16,Sorocaba,8,itapetininga,Itapetininga
+354330,Ribeirão Pires,1,Grande São Paulo,1,grande-abc,Grande ABC
+354340,Ribeirão Preto,13,Ribeirão Preto,13,aquifero-guarani,Aquífero Guarani
+354350,Riversul,16,Sorocaba,8,itapeva,Itapeva
+354360,Rifaina,8,Franca,13,tres-colinas,Três Colinas
+354370,Rincão,3,Araraquara,18,central-do-drs-iii,Central do DRS III
+354380,Rinópolis,9,Marília,10,tupa,Tupã
+354390,Rio Claro,10,Piracicaba,14,rio-claro,Rio Claro
+354400,Rio das Pedras,10,Piracicaba,14,piracicaba,Piracicaba
+354410,Rio Grande da Serra,1,Grande São Paulo,1,grande-abc,Grande ABC
+354420,Riolândia,15,São José do Rio Preto,12,votuporanga,Votuporanga
+354425,Rosana,11,Presidente Prudente,11,pontal-do-paranapanema,Pontal do Paranapanema
+354430,Roseira,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+354440,Rubiácea,2,Araçatuba,19,central-do-drs-ii,Central do DRS II
+354450,Rubinéia,15,São José do Rio Preto,12,santa-fe-do-sul,Santa Fé do Sul
+354460,Sabino,6,Bauru,9,lins,Lins
+354470,Sagres,9,Marília,10,adamantina,Adamantina
+354480,Sales,15,São José do Rio Preto,12,catanduva,Catanduva
+354490,Sales Oliveira,8,Franca,13,alta-anhanguera,Alta Anhanguera
+354500,Salesópolis,1,Grande São Paulo,2,alto-do-tiete,Alto do Tietê
+354510,Salmourão,9,Marília,10,adamantina,Adamantina
+354515,Saltinho,10,Piracicaba,14,piracicaba,Piracicaba
+354520,Salto,16,Sorocaba,8,sorocaba,Sorocaba
+354530,Salto de Pirapora,16,Sorocaba,8,sorocaba,Sorocaba
+354540,Salto Grande,9,Marília,10,ourinhos,Ourinhos
+354550,Sandovalina,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+354560,Santa Adélia,15,São José do Rio Preto,12,catanduva,Catanduva
+354570,Santa Albertina,15,São José do Rio Preto,12,jales,Jales
+354580,Santa Bárbara d'Oeste,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+354600,Santa Branca,17,Taubaté,17,alto-vale-do-paraiba,Alto Vale do Paraíba
+354610,Santa Clara d'Oeste,15,São José do Rio Preto,12,santa-fe-do-sul,Santa Fé do Sul
+354620,Santa Cruz da Conceição,10,Piracicaba,14,araras,Araras
+354625,Santa Cruz da Esperança,13,Ribeirão Preto,13,vale-das-cachoeiras,Vale das Cachoeiras
+354630,Santa Cruz das Palmeiras,14,São João da Boa Vista,15,mantiqueira,Mantiqueira
+354640,Santa Cruz do Rio Pardo,9,Marília,10,ourinhos,Ourinhos
+354650,Santa Ernestina,3,Araraquara,18,norte-do-drs-iii,Norte do DRS III
+354660,Santa Fé do Sul,15,São José do Rio Preto,12,santa-fe-do-sul,Santa Fé do Sul
+354670,Santa Gertrudes,10,Piracicaba,14,rio-claro,Rio Claro
+354680,Santa Isabel,1,Grande São Paulo,2,alto-do-tiete,Alto do Tietê
+354690,Santa Lúcia,3,Araraquara,18,central-do-drs-iii,Central do DRS III
+354700,Santa Maria da Serra,10,Piracicaba,14,piracicaba,Piracicaba
+354710,Santa Mercedes,11,Presidente Prudente,11,alta-paulista,Alta Paulista
+354720,Santana da Ponte Pensa,15,São José do Rio Preto,12,jales,Jales
+354730,Santana de Parnaíba,1,Grande São Paulo,5,rota-dos-bandeirantes,Rota dos Bandeirantes
+354740,Santa Rita d'Oeste,15,São José do Rio Preto,12,santa-fe-do-sul,Santa Fé do Sul
+354750,Santa Rita do Passa Quatro,13,Ribeirão Preto,13,aquifero-guarani,Aquífero Guarani
+354760,Santa Rosa de Viterbo,13,Ribeirão Preto,13,aquifero-guarani,Aquífero Guarani
+354765,Santa Salete,15,São José do Rio Preto,12,jales,Jales
+354770,Santo Anastácio,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+354780,Santo André,1,Grande São Paulo,1,grande-abc,Grande ABC
+354790,Santo Antônio da Alegria,13,Ribeirão Preto,13,vale-das-cachoeiras,Vale das Cachoeiras
+354800,Santo Antônio de Posse,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+354805,Santo Antônio do Aracanguá,2,Araçatuba,19,central-do-drs-ii,Central do DRS II
+354810,Santo Antônio do Jardim,14,São João da Boa Vista,15,mantiqueira,Mantiqueira
+354820,Santo Antônio do Pinhal,17,Taubaté,17,v-paraiba-reg-serrana,Vale do Paraíba e Região Serrana
+354830,Santo Expedito,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+354840,Santópolis do Aguapeí,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+354850,Santos,4,Baixada Santista,7,baixada-santista,Baixada Santista
+354860,São Bento do Sapucaí,17,Taubaté,17,v-paraiba-reg-serrana,Vale do Paraíba e Região Serrana
+354870,São Bernardo do Campo,1,Grande São Paulo,1,grande-abc,Grande ABC
+354880,São Caetano do Sul,1,Grande São Paulo,1,grande-abc,Grande ABC
+354890,São Carlos,3,Araraquara,18,coracao-do-drs-iii,Coração do DRS III
+354900,São Francisco,15,São José do Rio Preto,12,jales,Jales
+354910,São João da Boa Vista,14,São João da Boa Vista,15,mantiqueira,Mantiqueira
+354920,São João das Duas Pontes,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+354925,São João de Iracema,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+354930,São João do Pau d'Alho,11,Presidente Prudente,11,alta-paulista,Alta Paulista
+354940,São Joaquim da Barra,8,Franca,13,alta-anhanguera,Alta Anhanguera
+354950,São José da Bela Vista,8,Franca,13,tres-colinas,Três Colinas
+354960,São José do Barreiro,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+354970,São José do Rio Pardo,14,São João da Boa Vista,15,rio-pardo,Rio Pardo
+354980,São José do Rio Preto,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+354990,São José dos Campos,17,Taubaté,17,alto-vale-do-paraiba,Alto Vale do Paraíba
+354995,São Lourenço da Serra,1,Grande São Paulo,4,mananciais,Mananciais
+355000,São Luiz do Paraitinga,17,Taubaté,17,v-paraiba-reg-serrana,Vale do Paraíba e Região Serrana
+355010,São Manuel,6,Bauru,9,polo-cuesta,Polo Cuesta
+355020,São Miguel Arcanjo,16,Sorocaba,8,itapetininga,Itapetininga
+355030,São Paulo,1,Grande São Paulo,6,sao-paulo,São Paulo
+355040,São Pedro,10,Piracicaba,14,piracicaba,Piracicaba
+355050,São Pedro do Turvo,9,Marília,10,ourinhos,Ourinhos
+355060,São Roque,16,Sorocaba,8,sorocaba,Sorocaba
+355070,São Sebastião,17,Taubaté,17,litoral-norte,Litoral Norte
+355080,São Sebastião da Grama,14,São João da Boa Vista,15,rio-pardo,Rio Pardo
+355090,São Simão,13,Ribeirão Preto,13,aquifero-guarani,Aquífero Guarani
+355100,São Vicente,4,Baixada Santista,7,baixada-santista,Baixada Santista
+355110,Sarapuí,16,Sorocaba,8,itapetininga,Itapetininga
+355120,Sarutaiá,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+355130,Sebastianópolis do Sul,15,São José do Rio Preto,12,votuporanga,Votuporanga
+355140,Serra Azul,13,Ribeirão Preto,13,aquifero-guarani,Aquífero Guarani
+355150,Serrana,13,Ribeirão Preto,13,aquifero-guarani,Aquífero Guarani
+355160,Serra Negra,7,Campinas,15,circuito-das-aguas,Circuito das Águas
+355170,Sertãozinho,13,Ribeirão Preto,13,horizonte-verde,Horizonte Verde
+355180,Sete Barras,12,Registro,7,vale-do-ribeira,Vale do Ribeira
+355190,Severínia,5,Barretos,13,norte-barretos,Norte - Barretos
+355200,Silveiras,17,Taubaté,17,circ-da-fe-v-historico,Circuito da Fé / Vale Histórico
+355210,Socorro,7,Campinas,16,braganca,Bragança
+355220,Sorocaba,16,Sorocaba,8,sorocaba,Sorocaba
+355230,Sud Mennucci,2,Araçatuba,19,lagos-do-drs-ii,Lagos do DRS II
+355240,Sumaré,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+355250,Suzano,1,Grande São Paulo,2,alto-do-tiete,Alto do Tietê
+355255,Suzanápolis,2,Araçatuba,19,lagos-do-drs-ii,Lagos do DRS II
+355260,Tabapuã,15,São José do Rio Preto,12,catanduva,Catanduva
+355270,Tabatinga,3,Araraquara,18,centro-oeste-do-drs-iii,Centro Oeste do DRS III
+355280,Taboão da Serra,1,Grande São Paulo,4,mananciais,Mananciais
+355290,Taciba,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+355300,Taguaí,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+355310,Taiaçu,5,Barretos,13,sul-barretos,Sul - Barretos
+355320,Taiúva,5,Barretos,13,sul-barretos,Sul - Barretos
+355330,Tambaú,14,São João da Boa Vista,15,mantiqueira,Mantiqueira
+355340,Tanabi,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+355350,Tapiraí,16,Sorocaba,8,sorocaba,Sorocaba
+355360,Tapiratiba,14,São João da Boa Vista,15,rio-pardo,Rio Pardo
+355365,Taquaral,5,Barretos,13,sul-barretos,Sul - Barretos
+355370,Taquaritinga,3,Araraquara,18,norte-do-drs-iii,Norte do DRS III
+355380,Taquarituba,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+355385,Taquarivaí,16,Sorocaba,8,itapeva,Itapeva
+355390,Tarabai,11,Presidente Prudente,11,alta-sorocabana,Alta Sorocabana
+355395,Tarumã,9,Marília,10,assis,Assis
+355400,Tatuí,16,Sorocaba,8,itapetininga,Itapetininga
+355410,Taubaté,17,Taubaté,17,v-paraiba-reg-serrana,Vale do Paraíba e Região Serrana
+355420,Tejupá,6,Bauru,9,vale-do-jurumirim,Vale do Jurumirim
+355430,Teodoro Sampaio,11,Presidente Prudente,11,pontal-do-paranapanema,Pontal do Paranapanema
+355440,Terra Roxa,5,Barretos,13,sul-barretos,Sul - Barretos
+355450,Tietê,16,Sorocaba,8,sorocaba,Sorocaba
+355460,Timburi,9,Marília,10,ourinhos,Ourinhos
+355465,Torre de Pedra,6,Bauru,9,polo-cuesta,Polo Cuesta
+355470,Torrinha,6,Bauru,9,jau,Jaú
+355475,Trabiju,3,Araraquara,18,central-do-drs-iii,Central do DRS III
+355480,Tremembé,17,Taubaté,17,v-paraiba-reg-serrana,Vale do Paraíba e Região Serrana
+355490,Três Fronteiras,15,São José do Rio Preto,12,santa-fe-do-sul,Santa Fé do Sul
+355495,Tuiuti,7,Campinas,16,braganca,Bragança
+355500,Tupã,9,Marília,10,tupa,Tupã
+355510,Tupi Paulista,11,Presidente Prudente,11,alta-paulista,Alta Paulista
+355520,Turiúba,2,Araçatuba,19,consorcios-do-drs-ii,Consórcios do DRS II
+355530,Turmalina,15,São José do Rio Preto,12,fernandopolis,Fernandópolis
+355535,Ubarana,15,São José do Rio Preto,12,jose-bonifacio,José Bonifácio
+355540,Ubatuba,17,Taubaté,17,litoral-norte,Litoral Norte
+355550,Ubirajara,9,Marília,10,marilia,Marília
+355560,Uchoa,15,São José do Rio Preto,12,sao-jose-do-rio-preto,São José do Rio Preto
+355570,União Paulista,15,São José do Rio Preto,12,jose-bonifacio,José Bonifácio
+355580,Urânia,15,São José do Rio Preto,12,jales,Jales
+355590,Uru,6,Bauru,9,lins,Lins
+355600,Urupês,15,São José do Rio Preto,12,catanduva,Catanduva
+355610,Valentim Gentil,15,São José do Rio Preto,12,votuporanga,Votuporanga
+355620,Valinhos,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+355630,Valparaíso,2,Araçatuba,19,central-do-drs-ii,Central do DRS II
+355635,Vargem,7,Campinas,16,braganca,Bragança
+355640,Vargem Grande do Sul,14,São João da Boa Vista,15,mantiqueira,Mantiqueira
+355645,Vargem Grande Paulista,1,Grande São Paulo,4,mananciais,Mananciais
+355650,Várzea Paulista,7,Campinas,16,jundiai,Jundiaí
+355660,Vera Cruz,9,Marília,10,marilia,Marília
+355670,Vinhedo,7,Campinas,15,reg-metro-campinas,Região Metropolitana de Campinas
+355680,Viradouro,5,Barretos,13,sul-barretos,Sul - Barretos
+355690,Vista Alegre do Alto,5,Barretos,13,sul-barretos,Sul - Barretos
+355695,Vitória Brasil,15,São José do Rio Preto,12,jales,Jales
+355700,Votorantim,16,Sorocaba,8,sorocaba,Sorocaba
+355710,Votuporanga,15,São José do Rio Preto,12,votuporanga,Votuporanga
+355715,Zacarias,15,São José do Rio Preto,12,jose-bonifacio,José Bonifácio
+355720,Chavantes,9,Marília,10,ourinhos,Ourinhos
+355730,Estiva Gerbi,14,São João da Boa Vista,15,baixa-mogiana,Baixa Mogiana

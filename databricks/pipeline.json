@@ -1,0 +1,11 @@
+{
+  "name": "neonatal_medallion",
+  "catalog": "saude",
+  "schema": "neonatal",
+  "serverless": true,
+  "continuous": false,
+  "channel": "CURRENT",
+  "photon": true,
+  "libraries": [{ "notebook": { "path": "/Workspace/Users/<you>/predicao-neonatal/01_pipeline_dlt" } }],
+  "configuration": { "raw_path": "/Volumes/saude/neonatal/raw/csv" }
+}

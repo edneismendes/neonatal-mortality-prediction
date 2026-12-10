@@ -1,0 +1,6 @@
+raw/
+work/
+models/
+__pycache__/
+*.parquet
+node_modules/

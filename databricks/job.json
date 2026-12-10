@@ -1,0 +1,54 @@
+{
+  "name": "neonatal_mortality_prediction",
+  "description": "SINASC + SIM (OpenDataSUS) -> Lakeflow pipeline -> train 4 models (Furtado et al., 2027) -> batch scoring for the SP State dashboard.",
+  "tags": { "project": "predicao-neonatal", "domain": "saude-publica" },
+  "schedule": { "quartz_cron_expression": "0 0 6 ? * MON", "timezone_id": "America/Sao_Paulo", "pause_status": "PAUSED" },
+  "max_concurrent_runs": 1,
+  "parameters": [
+    { "name": "catalog", "default": "saude" },
+    { "name": "schema", "default": "neonatal" },
+    { "name": "birth_years", "default": "2022,2023,2024,2025" },
+    { "name": "train_years", "default": "2022,2023" },
+    { "name": "val_year", "default": "2024" },
+    { "name": "test_year", "default": "2025" }
+  ],
+  "tasks": [
+    {
+      "task_key": "ingest_opendatasus",
+      "notebook_task": { "notebook_path": "/Workspace/Users/<you>/predicao-neonatal/00_ingest_opendatasus", "source": "WORKSPACE" },
+      "job_cluster_key": "etl"
+    },
+    {
+      "task_key": "pipeline_bronze_silver_gold",
+      "depends_on": [{ "task_key": "ingest_opendatasus" }],
+      "pipeline_task": { "pipeline_id": "<id of the pipeline 'neonatal_medallion'>", "full_refresh": false }
+    },
+    {
+      "task_key": "train_models",
+      "depends_on": [{ "task_key": "pipeline_bronze_silver_gold" }],
+      "notebook_task": {
+        "notebook_path": "/Workspace/Users/<you>/predicao-neonatal/02_train_models", "source": "WORKSPACE",
+        "base_parameters": { "evals": "100", "folds": "10" }
+      },
+      "job_cluster_key": "ml",
+      "timeout_seconds": 43200
+    },
+    {
+      "task_key": "score_and_publish",
+      "depends_on": [{ "task_key": "train_models" }],
+      "notebook_task": { "notebook_path": "/Workspace/Users/<you>/predicao-neonatal/03_score_batch", "source": "WORKSPACE",
+                         "base_parameters": { "score_years": "2024,2025" } },
+      "job_cluster_key": "ml"
+    }
+  ],
+  "job_clusters": [
+    { "job_cluster_key": "etl",
+      "new_cluster": { "spark_version": "16.4.x-scala2.12", "node_type_id": "Standard_D4ds_v5", "num_workers": 1,
+                       "data_security_mode": "SINGLE_USER" } },
+    { "job_cluster_key": "ml",
+      "new_cluster": { "spark_version": "16.4.x-cpu-ml-scala2.12", "node_type_id": "Standard_D16ds_v5", "num_workers": 0,
+                       "spark_conf": { "spark.master": "local[*]", "spark.databricks.cluster.profile": "singleNode" },
+                       "custom_tags": { "ResourceClass": "SingleNode" }, "data_security_mode": "SINGLE_USER" } }
+  ],
+  "email_notifications": { "on_failure": ["<your e-mail>"] }
+}
