@@ -1,0 +1,76 @@
+{
+ "train_years": [
+  2022,
+  2023
+ ],
+ "val_year": 2024,
+ "evals": 30,
+ "folds": 5,
+ "n_train": 286349,
+ "deaths_train": 1598,
+ "n_val": 133195,
+ "deaths_val": 798,
+ "models": {
+  "catboost": {
+   "params": {
+    "border_count": 254,
+    "depth": 4,
+    "iterations": 250,
+    "l2_leaf_reg": 5.0,
+    "learning_rate": 0.02955264790029173
+   },
+   "cv_f1": 0.5094910911421617,
+   "thresholds": {
+    "default_0.5": 0.5,
+    "max_sens_spec": 0.008559014974432115,
+    "fixed_sens_0.80": 0.03828389566194524
+   },
+   "seconds": 651
+  },
+  "xgboost": {
+   "params": {
+    "colsample_bytree": 0.5527810491040572,
+    "learning_rate": 0.06924243308294703,
+    "max_depth": 3,
+    "min_child_weight": 10,
+    "n_estimators": 200,
+    "reg_lambda": 1.6743004719404047,
+    "subsample": 0.9376238045745737
+   },
+   "cv_f1": 0.50312713050939,
+   "thresholds": {
+    "default_0.5": 0.5,
+    "max_sens_spec": 0.006301607936620712,
+    "fixed_sens_0.80": 0.041282620280981064
+   },
+   "seconds": 199
+  },
+  "lightgbm": {
+   "params": {
+    "colsample_bytree": 0.9967030128376158,
+    "learning_rate": 0.025682583588813354,
+    "min_child_samples": 50,
+    "n_estimators": 250,
+    "num_leaves": 15,
+    "reg_lambda": 2.8673048470873264
+   },
+   "cv_f1": 0.4999366628046854,
+   "thresholds": {
+    "default_0.5": 0.5,
+    "max_sens_spec": 0.006492663977631253,
+    "fixed_sens_0.80": 0.048135312046826854
+   },
+   "seconds": 493
+  },
+  "logistic_regression": {
+   "params": {},
+   "cv_f1": null,
+   "thresholds": {
+    "default_0.5": 0.5,
+    "max_sens_spec": 0.0057683994847425035,
+    "fixed_sens_0.80": 0.03289209441793818
+   },
+   "seconds": 1
+  }
+ }
+}

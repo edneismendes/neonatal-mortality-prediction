@@ -1,0 +1,73 @@
+# Databricks Asset Bundle: deploys the pipeline and the job together.
+#   databricks bundle validate
+#   databricks bundle deploy -t dev
+#   databricks bundle run neonatal_mortality_prediction -t dev
+bundle:
+  name: predicao-neonatal
+
+variables:
+  catalog: { default: saude }
+  schema: { default: neonatal }
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://<your-workspace>.azuredatabricks.net
+
+resources:
+  pipelines:
+    neonatal_medallion:
+      name: neonatal_medallion
+      catalog: ${var.catalog}
+      schema: ${var.schema}
+      serverless: true
+      photon: true
+      libraries:
+        - notebook: { path: ./01_pipeline_dlt.py }
+      configuration:
+        raw_path: /Volumes/${var.catalog}/${var.schema}/raw/csv
+
+  jobs:
+    neonatal_mortality_prediction:
+      name: neonatal_mortality_prediction
+      max_concurrent_runs: 1
+      schedule:
+        quartz_cron_expression: "0 0 6 ? * MON"
+        timezone_id: America/Sao_Paulo
+        pause_status: PAUSED
+      parameters:
+        - { name: catalog, default: "${var.catalog}" }
+        - { name: schema, default: "${var.schema}" }
+        - { name: birth_years, default: "2022,2023,2024,2025" }
+        - { name: train_years, default: "2022,2023" }
+        - { name: val_year, default: "2024" }
+        - { name: test_year, default: "2025" }
+      job_clusters:
+        - job_cluster_key: etl
+          new_cluster: { spark_version: 16.4.x-scala2.12, node_type_id: Standard_D4ds_v5, num_workers: 1, data_security_mode: SINGLE_USER }
+        - job_cluster_key: ml
+          new_cluster:
+            spark_version: 16.4.x-cpu-ml-scala2.12
+            node_type_id: Standard_D16ds_v5
+            num_workers: 0
+            spark_conf: { spark.master: "local[*]", spark.databricks.cluster.profile: singleNode }
+            custom_tags: { ResourceClass: SingleNode }
+            data_security_mode: SINGLE_USER
+      tasks:
+        - task_key: ingest_opendatasus
+          job_cluster_key: etl
+          notebook_task: { notebook_path: ./00_ingest_opendatasus.py }
+        - task_key: pipeline_bronze_silver_gold
+          depends_on: [{ task_key: ingest_opendatasus }]
+          pipeline_task: { pipeline_id: "${resources.pipelines.neonatal_medallion.id}" }
+        - task_key: train_models
+          depends_on: [{ task_key: pipeline_bronze_silver_gold }]
+          job_cluster_key: ml
+          timeout_seconds: 43200
+          notebook_task: { notebook_path: ./02_train_models.py, base_parameters: { evals: "100", folds: "10" } }
+        - task_key: score_and_publish
+          depends_on: [{ task_key: train_models }]
+          job_cluster_key: ml
+          notebook_task: { notebook_path: ./03_score_batch.py, base_parameters: { score_years: "2024,2025" } }
